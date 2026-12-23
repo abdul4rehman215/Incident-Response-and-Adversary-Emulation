@@ -129,8 +129,8 @@ Each lab is execution-focused and includes:
 
 | Lab | Title | Focus Area |
 |-----|-------|------------|
-| 01 | [Incident Response Lifecycle](./lab01-incident-response-lifecycle) | NIST IR Framework Implementation |
-| 02 | [Live System Analysis (Linux)](./lab02-live-system-analysis-linux) | auditd & Log Correlation |
+| 01 | [Incident Response Lifecycle](./lab01%5C342%5C200%5C223incident-response-lifecycle) | NIST IR Framework Implementation |
+| 02 | [Live System Analysis (Linux)](./lab02-live-system-analysis-%28linux%29) | auditd & Log Correlation |
 | 03 | [Memory Forensics with Volatility](./lab03-memory-forensics-with-volatility) | Memory Dump Analysis & Rootkit Detection |
 | 04 | [Network Forensics with Zeek](./lab04-network-forensics-with-zeek) | Traffic Analysis & Detection Scripts |
 | 05 | [Incident Detection with Suricata](./lab05-incident-detection-with-suricata) | IDS Rule Engineering |
@@ -162,7 +162,7 @@ Each lab is execution-focused and includes:
 
 | Lab | Title | Focus Area |
 |-----|-------|------------|
-| 07 | [OSINT with theHarvester](./lab07-osint-with-theharvester) | Passive Intelligence Gathering |
+| 07 | [OSINT with theHarvester](./lab07-osint-with-theHarvester) | Passive Intelligence Gathering |
 | 08 | [Infrastructure Mapping with Maltego](./lab08-web-reconnaissance-with-maltego) | Attack Surface Visualization |
 | 09 | [Network Scanning & Enumeration (Nmap)](./lab09-scanning-&-enumeration-with-nmap) | Service & Vulnerability Detection |
 | 10 | [SMB Enumeration (Enum4Linux)](./lab10-smb-scanning-enum4linux) | Internal Service Enumeration |
